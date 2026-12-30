@@ -26,7 +26,7 @@ Ideas from Japanese preschools:
 
 ## Install on the tablet
 
-1. Open the app's address in Chrome.
+1. Open the app's address in Chrome: https://lobedicaj-cmd.github.io/family-garden-app/
 2. Open Chrome's menu (three dots), then tap **Add to Home screen** or **Install app**.
 3. Open it from the home screen. After the first visit it also works without internet.
 
